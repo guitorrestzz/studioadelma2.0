@@ -1,0 +1,1 @@
+# studioadelma2.0
